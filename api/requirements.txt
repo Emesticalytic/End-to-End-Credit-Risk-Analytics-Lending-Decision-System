@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+fastapi
+uvicorn
+pydantic
+python-dotenv
+shap
+matplotlib
+seaborn
+azure-ai-ml
+azure-identity
+EOF

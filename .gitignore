@@ -1,0 +1,37 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+notebooks/fintech_env/
+
+# Azure ML and notebook temporary files
+.ipynb_aml_checkpoints/
+**/.ipynb_aml_checkpoints/
+*.amltmp
+*.amlignore.amltmp
+.amlignore.amltmp
+
+# Local environment and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Large/raw generated artifacts to keep out of future commits
+ziuWkdUR
+outputs/
+*.log

@@ -1,0 +1,54 @@
+Fintech_Credit_Risk_Project/
+│
+├── data/
+│   └── credit_risk_dataset.csv
+│
+├── notebooks/
+│   ├── 01_Load_Data.ipynb
+│   ├── 02_Data_Quality_Assessment.ipynb
+│   ├── 03_Data_Cleaning.ipynb
+│   ├── 04_EDA.ipynb
+│   ├── 05_Preprocessing.ipynb
+│   ├── 07_Feature_Engineering.ipynb
+│   ├── 08_Baseline_Model.ipynb
+│   ├── 09_XGBoost_Model.ipynb
+│   ├── 10_Model_Evaluation.ipynb
+│   ├── 11_SHAP_Explainability.ipynb
+│
+├── src/
+│   ├── train.py
+│   ├── evaluate.py
+│   ├── preprocess.py
+│   └── utils.py
+│
+├── azureml/
+│   ├── environment.yml
+│   ├── train_job.yml
+│   └── pipeline.yml
+│
+├── api/
+│   ├── main.py
+│   ├── Dockerfile
+│   ├── requirements.txt
+│   └── model.pkl
+│
+└── outputs/
+
+
+-------------------------------------------------------------
+
+  01_Project_Setup
+- 02_Generate_Realistic_Banking_Dataset   ← NEW
+- 03_Load_Data
+- 04_Data_Quality_Assessment
+- 05_Data_Cleaning
+- 06_EDA
+- 07_Preprocessing
+- 08_Feature_Engineering
+- 09_Baseline_Model
+- 10_XGBoost_Model
+- 11_Model_Evaluation
+- 12_SHAP_Explainability
+- 13_Business_Recommendations
+- 14_API_Deployment
+- 15_Azure_ML_Pipeline
