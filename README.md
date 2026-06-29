@@ -15,6 +15,12 @@
 
 This project demonstrates an end-to-end machine learning solution for predicting customer credit default risk and supporting lending decisions using modern data science and machine learning engineering practices.
 
+## Data Disclaimer
+
+This project uses a synthetic credit risk dataset created for learning, portfolio demonstration, and model development purposes. The data does not contain real customer records, personally identifiable information, or confidential financial institution data.
+
+The model outputs, lending decisions, expected loss calculations, and risk-based pricing examples are illustrative only. They should not be used for real lending, underwriting, compliance, or investment decisions without validation on approved production data, model governance review, and regulatory oversight.
+
 The solution predicts the **Probability of Default (PD)** for loan applicants and translates predictions into practical lending decisions through:
 
 - Probability of Default (PD)
